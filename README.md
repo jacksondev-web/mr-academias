@@ -1,10 +1,12 @@
 # 🏋️ MR Academias 💪
-## 🔥 Plataforma para academias
-Plataforma digital para gerenciamento de academias, alunos, planos e atividades 📊
+## 🔥 Plataforma completa para academias
+Plataforma digital para gerenciamento de academias, alunos, planos e atividades 📊 Tudo que a sua academia precisa em um só lugar!
 ### ✨ Recursos
-- 👥 Gerenciamento de alunos
-- 📋 Planos e atividades
-- 🏋️ Gestão completa da academia
+- 👥 **Alunos** — cadastro e gerenciamento completo de alunos
+- 📋 **Planos** — planos e mensalidades organizados
+- 🎯 **Atividades** — controle de atividades e modalidades
+- 🏋️ **Treinos** — fichas e acompanhamento de treinos
+- 📱 **Acesso pelo celular** — gestão de qualquer lugar
 ### 🌐 Acesse ao vivo
 👉 https://mracademias.vercel.app
 ---
