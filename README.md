@@ -1,3 +1,4 @@
+![banner](banner.webp)
 # 🏋️ MR Academias 💪
 ## 🔥 Plataforma completa para academias
 Plataforma digital para gerenciamento de academias, alunos, planos e atividades 📊 Tudo que a sua academia precisa em um só lugar!
